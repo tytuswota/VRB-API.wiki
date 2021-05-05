@@ -2,7 +2,7 @@ Welcome to the VRB-API wiki!
 This API sends messages form the web client to a connected device or from the device to the database.
 
 # Sending messages to the API
-You can send a message to control a component on the device or the device can send a measurement message of battery.
+You can send a message to control a component on the device or the device can send a measurement message of the battery.
 Control messages can only control: 
 1. The pump motors
 2. Timers
