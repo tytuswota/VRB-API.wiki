@@ -1,4 +1,4 @@
-Welcome to the VRB-API wiki!
+Welcome to the VRB-API wiki! 
 This API sends messages form the web client to a connected device or from the device to the database.
 
 # Sending messages to the API
